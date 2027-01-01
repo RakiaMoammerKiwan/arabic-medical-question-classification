@@ -10,7 +10,7 @@ Built for the fifth-year NLP practical assignment at FITE (2026), run as a priva
 
 Patients write in a mix of formal and dialectal Arabic, with English drug names and numbers glued to words. The classes are also imbalanced: respiratory diseases make up only 2.8% of the training data, so macro-F1 is the main metric.
 
-![Class distribution](images/class_distribution.png)
+![Class distribution](class_distribution.png)
 
 | Split | Questions |
 |---|---|
@@ -58,7 +58,7 @@ The notebook shows the tuned-weight blend. The final submission averaged the fiv
 
 Blood diseases (F1 0.73) and general medicine (F1 0.78) are the hardest classes. Blood diseases have few examples, and general medicine overlaps with most other specialties. The matrix below is for the best single classical model, not the final blend.
 
-![Confusion matrix of the best single classical model](images/confusion_matrix.png)
+![Confusion matrix of the best single classical model](confusion_matrix.png)
 
 ## Running it
 
