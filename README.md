@@ -72,4 +72,4 @@ The notebook needs the competition CSV files and the experiment log `experiments
 
 ## Team
 
-Raqia Kiwan and [ Maysaa Alhaj Ali]
+Raqia Kiwan and Maysaa Alhaj Ali
